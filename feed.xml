@@ -5,11 +5,11 @@
     <link>https://lucavitali82.github.io/public-appearance-rss/</link>
     <description>Upcoming public appearances and events in Italy for the monitored public figures.</description>
     <language>it-IT</language>
-    <lastBuildDate>Fri, 04 Dec 2026 09:22:53 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 09:42:15 +0100</lastBuildDate>
     <item>
       <title>Valentino Rossi — Moto d’Oro FMI 2026</title>
       <link>https://www.federmoto.it/moto-d-oro-fmi/</link>
-      <description>Valentino Rossi tra i premiati della cerimonia Moto d’Oro 2026 della Federazione Motociclistica Italiana; giovedì 10 dicembre 2026, dalle ore 19:00; Teatro Amintore Galli, Rimini. Ammissione al pubblico: non indicata nella pagina ufficiale; la FMI annuncia copertura sui propri canali social, non conferma biglietti o accesso aperto. Scoperto il 4 dicembre 2026.</description>
+      <description>Valentino Rossi tra i premiati della cerimonia Moto d’Oro 2026 della Federazione Motociclistica Italiana; giovedì 10 dicembre 2026, dalle ore 19:00; Teatro Amintore Galli, Rimini. Ammissione: gratuita; la FMI dichiara esplicitamente che l’evento è aperto al pubblico. Scoperto il 4 dicembre 2026.</description>
       <source url="https://www.federmoto.it/moto-d-oro-fmi/">Federazione Motociclistica Italiana — organizzatore ufficiale</source>
       <guid isPermaLink="false">valentino-rossi-moto-d-oro-fmi-2026-12-10</guid>
       <pubDate>Fri, 04 Dec 2026 09:22:53 +0100</pubDate>
@@ -93,6 +93,14 @@
       <source url="https://www.ansa.it/sito/notizie/cultura/teatro/2026/11/24/gianluca-gazzoli-debutta-a-teatro-con-ti-dico-una-cosa-che-non_62562987-e8b2-48b0-814e-4bc3a3de5567.html">ANSA — notizia sul debutto teatrale; TicketOne — biglietteria</source>
       <guid isPermaLink="false">gianluca-gazzoli-ti-dico-una-cosa-che-non-ho-mai-detto-2027-05-07</guid>
       <pubDate>Wed, 25 Nov 2026 09:27:26 +0100</pubDate>
+    </item>
+    <item>
+      <title>Dario Fabbri — Legami sacrali e pseudoerotici: miti e comunità di destino</title>
+      <link>https://www.ticketone.it/artist/dario-fabbri/</link>
+      <description>Dario Fabbri, incontro nell’ambito del Festival della Bellezza; domenica 23 maggio 2027, ore 19:30; Anfiteatro del Vittoriale, Gardone Riviera (BS). Ammissione: a pagamento; TicketOne indica la data e la sede, con prezzi in caricamento al momento della verifica. Scoperto il 5 dicembre 2026.</description>
+      <source url="https://www.ticketone.it/artist/dario-fabbri/">TicketOne — scheda artista e biglietteria; Festival della Bellezza</source>
+      <guid isPermaLink="false">dario-fabbri-legami-sacrali-pseudoerotici-2027-05-23</guid>
+      <pubDate>Sat, 05 Dec 2026 09:42:15 +0100</pubDate>
     </item>
   </channel>
 </rss>
